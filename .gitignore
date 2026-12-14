@@ -1,0 +1,23 @@
+# Environment variables
+.env
+*.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Other standalone scripts (not used by Agents.py)
+agentswithrunnabes.py
+newssummarizer.py
+owntool.py
+parallelrunnble.py
+runnablepassthrough.py
+sequencerunnable.py
+toolcalling.py
+
+# Virtual environments
+.venv/
+venv/
